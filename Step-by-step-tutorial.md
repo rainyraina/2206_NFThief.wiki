@@ -27,9 +27,6 @@ The commands below are tested for Ubuntu 20.04
       <br><img src="https://user-images.githubusercontent.com/61367983/161025389-54a4cc94-0a3f-4fd2-9597-36e680af57ea.png" width="30%" height="30%">
    2. Next, click "Export Private Key". You will be prompted to key in your Metamask password. After keying in the password, you will see the private key.
 
-
-
-
 ### 3. Alchemy account
 1. Browse to [Alchemy](https://dashboard.alchemyapi.io/) and create an account for it.
 2. After logging into Alchemy, you will see the "+CREATE APP" button on your right, click it.
@@ -55,9 +52,10 @@ https://etherscan.io/myapikey
 3. You will see the key is created successfully. Note down the API key token as you will need it when editing the .env file.
 <br><img src="https://user-images.githubusercontent.com/61367983/161030292-6a58ffe2-b687-47f9-9a7f-bf184e9401f2.png" width="65%" height="65%"> 
 
+### 5. Create account for NFT platforms
+Create account for [Rarible](https://rinkeby.rarible.com/), [NFTrade](https://testnets.nftrade.com/), [Opensea](https://testnets.opensea.io/), and [Looksrare](https://rinkeby.looksrare.org/) with your Metamask.
 
-
-### 5. Pinata account
+### 6. Pinata account
 Browse to [Pinata](https://app.pinata.cloud/) and create an account for it.
 
 <br>
@@ -86,3 +84,14 @@ Leave the IPFS and MINT_NUM blank.
 Temporarily, for testing uploading contracts, just run 
 <br>`python3 uploadContract.py`
 <br> Please make sure you have enough Ethereum before minting the NFTs (1 NFT = 0.01 eth)
+
+<br>
+
+## After running the program
+Verify whether the NFT is auto-uploaded to
+| Platform | Speed for auto-upload |
+| -------- | --------------------- |
+| [Rarible](https://rinkeby.rarible.com/) | Fast |
+| [NFTrade](https://testnets.nftrade.com/) | Fast |
+| [Opensea](https://testnets.opensea.io/) | Very slow |
+| [Looksrare](https://rinkeby.looksrare.org/) | Depends on Opeansea because it retrieves from listing on Opensea |
