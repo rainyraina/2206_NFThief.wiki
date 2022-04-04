@@ -70,6 +70,8 @@ Leave the IPFS and MINT_NUM blank.
 ### 3. Install dependencies required for uploading contracts
 1. cd into uploadContract folder
 2. Install dependencies
+   <br>`sudo apt-get install python3-bs4`
+   <br>`sudo apt-get install python3-pandas`
    <br>`npm install dotenv --save`
    <br>`npm install @openzeppelin/contracts`
    <br><br>`npm install --save-dev hardhat`
@@ -81,14 +83,12 @@ Leave the IPFS and MINT_NUM blank.
 <br>
 
 ## Run the program
-Temporarily, for testing uploading contracts, just run 
-<br>`python3 uploadContract.py`
-<br> Please make sure you have enough Ethereum before minting the NFTs (1 NFT = 0.01 eth)
+`python3 main.py`
 
 <br>
 
 ## After running the program
-Verify whether the NFT is auto-uploaded to
+After uploading NFT with smart contract and verify that smart contract is deployed successfully, you verify whether the NFT is auto-uploaded to
 | Platform | Speed for auto-upload |
 | -------- | --------------------- |
 | [Rarible](https://rinkeby.rarible.com/) | Fast |
