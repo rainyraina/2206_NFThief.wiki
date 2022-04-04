@@ -71,7 +71,7 @@ Leave the IPFS and MINT_NUM blank.
 1. cd into uploadContract folder
 2. Install dependencies
    <br>`sudo apt-get install python3-bs4`
-   <br>`sudo apt-get install python3-pandas`
+   <br>`sudo apt-get install python3-colorama`
    <br>`npm install dotenv --save`
    <br>`npm install @openzeppelin/contracts`
    <br><br>`npm install --save-dev hardhat`
