@@ -75,7 +75,7 @@ Leave the IPFS and MINT_NUM blank.
    <br>`npm install dotenv --save`
    <br>`npm install @openzeppelin/contracts`
    <br><br>`npm install --save-dev hardhat`
-   > Important note: <br><br> **Before running** `npm install --save-dev hardhat`, please **temporarily delete** the hardhat.config.js file from uploadNFT folder. It is because the npm will skip the installation if detected the preconfigured hardhat.config.js exists. <br><br>**After running** the command successfully, please **put back** the hardhat.config.js file before continuing with the the rest of the steps.
+   > Important note: <br><br> **Before running** `npm install --save-dev hardhat`, please **rename** the `hardhat.config.js` file in the uploadNFT folder to `hardhat.config.js.bak`. It is because the npm will skip the installation if detected the preconfigured hardhat.config.js exists. <br><br>**After running** the command successfully, you will see a new `hardhat.config.js` created. **Delete** this **new** `hardhat.config.js` and **rename** the `hardhat.config.js.bak` **back** to `hardhat.config.js` before continuing with the the rest of the steps.
 
    <br>`npm install @nomiclabs/hardhat-etherscan`
    <br>`npm install @nomiclabs/hardhat-waffle`
@@ -85,13 +85,10 @@ Leave the IPFS and MINT_NUM blank.
 ## Run the program
 `python3 main.py`
 
-<br>
+<br>After uploading NFT with smart contract and verify that smart contract is deployed successfully, you verify whether the NFT is auto-uploaded to
+<br> [Opensea](https://testnets.opensea.io/)
+<br> [Rarible](https://rinkeby.rarible.com/)
+<br> [NFTrade](https://testnets.nftrade.com/) 
+<br> [Looksrare](https://rinkeby.looksrare.org/)
 
-## After running the program
-After uploading NFT with smart contract and verify that smart contract is deployed successfully, you verify whether the NFT is auto-uploaded to
-| Platform | Speed for auto-upload |
-| -------- | --------------------- |
-| [Rarible](https://rinkeby.rarible.com/) | Fast |
-| [NFTrade](https://testnets.nftrade.com/) | Fast |
-| [Opensea](https://testnets.opensea.io/) | Very slow |
-| [Looksrare](https://rinkeby.looksrare.org/) | Depends on Opeansea because it retrieves from listing on Opensea |
+Here's the demo on how to run the program and verify the smart contract on the 4 platforms mentioned.
