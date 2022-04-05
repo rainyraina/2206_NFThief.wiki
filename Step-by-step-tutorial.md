@@ -62,20 +62,20 @@ Browse to [Pinata](https://app.pinata.cloud/) and create an account for it.
 
 ## Before running the project
 ### 1. Clone the project into the Linux VM
-### 2. Change the value in uploadContracts/.env file
+### 2. Change the value in uploadNFT/.env file
     API_URL="your HTTP URL for Alchemy app"
     PRIVATE_KEY="your Metamask private key"
     ETHERSCAN_API_KEY="your Etherscan API key token"
 Leave the IPFS and MINT_NUM blank.
-### 3. Install dependencies required for uploading contracts
-1. cd into uploadContract folder
+### 3. Install dependencies required for deploying smart contract
+1. cd into uploadNFT folder
 2. Install dependencies
    <br>`sudo apt-get install python3-bs4`
    <br>`sudo apt-get install python3-colorama`
    <br>`npm install dotenv --save`
    <br>`npm install @openzeppelin/contracts`
    <br><br>`npm install --save-dev hardhat`
-   > Important note: <br><br> **Before running** `npm install --save-dev hardhat`, please **temporarily delete** the hardhat.config.js file from uploadContract folder. It is because the npm will skip the installation if detected the preconfigured hardhat.config.js exists. <br><br>**After running** the command successfully, please **put back** the hardhat.config.js file before continuing with the the rest of the steps.
+   > Important note: <br><br> **Before running** `npm install --save-dev hardhat`, please **temporarily delete** the hardhat.config.js file from uploadNFT folder. It is because the npm will skip the installation if detected the preconfigured hardhat.config.js exists. <br><br>**After running** the command successfully, please **put back** the hardhat.config.js file before continuing with the the rest of the steps.
 
    <br>`npm install @nomiclabs/hardhat-etherscan`
    <br>`npm install @nomiclabs/hardhat-waffle`
