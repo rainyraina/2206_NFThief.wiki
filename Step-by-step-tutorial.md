@@ -85,6 +85,18 @@ Leave the IPFS and MINT_NUM blank.
 ## Run the program
 `python3 main.py`
 
+Examples of OpenSea mainnet NFT collection to test with:
+* cyberbrokers
+* lilpudgys
+* friendsies
+* wonderpals
+
+Examples of OpenSea testnet NFT collection to test with:
+* lateral
+* littlepenguin
+* webbyfriend
+* mywonderpals
+
 <br>After uploading NFT with smart contract and verify that smart contract is deployed successfully, you verify whether the NFT is auto-uploaded to
 <br> [Opensea](https://testnets.opensea.io/)
 <br> [Rarible](https://rinkeby.rarible.com/)
