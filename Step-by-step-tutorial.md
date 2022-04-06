@@ -52,7 +52,7 @@ https://etherscan.io/myapikey
 3. You will see the key is created successfully. Note down the API key token as you will need it when editing the .env file.
 <br><img src="https://user-images.githubusercontent.com/61367983/161030292-6a58ffe2-b687-47f9-9a7f-bf184e9401f2.png" width="65%" height="65%"> 
 
-### 5. Create account for NFT platforms
+### 5. Create account for NFT marketplaces
 Create account for [Rarible](https://rinkeby.rarible.com/), [NFTrade](https://testnets.nftrade.com/), [Opensea](https://testnets.opensea.io/), and [LooksRare](https://rinkeby.looksrare.org/) with your Metamask.
 
 ### 6. Pinata account
@@ -103,4 +103,5 @@ Examples of OpenSea testnet NFT collection to test with:
 * [NFTrade](https://testnets.nftrade.com/) 
 * [LooksRare](https://rinkeby.looksrare.org/)
 <br>
-Here's the [demo](https://www.youtube.com/watch?v=2GaBBdnadeU&t=238s) on how to run the program and verify the smart contract on the 4 platforms mentioned.
+
+Here's the [demo](https://www.youtube.com/watch?v=2GaBBdnadeU&t=238s) on how to run the program and verify the smart contract on the 4 marketplaces mentioned.
