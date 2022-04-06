@@ -98,9 +98,9 @@ Examples of OpenSea testnet NFT collection to test with:
 * mywonderpals
 
 <br>After uploading NFT with smart contract and verify that smart contract is deployed successfully, you verify whether the NFT is auto-uploaded to
-<br> [Opensea](https://testnets.opensea.io/)
-<br> [Rarible](https://rinkeby.rarible.com/)
-<br> [NFTrade](https://testnets.nftrade.com/) 
-<br> [LooksRare](https://rinkeby.looksrare.org/)
-
-Here's the demo on how to run the program and verify the smart contract on the 4 platforms mentioned.
+* [Opensea](https://testnets.opensea.io/)
+* [Rarible](https://rinkeby.rarible.com/)
+* [NFTrade](https://testnets.nftrade.com/) 
+* [LooksRare](https://rinkeby.looksrare.org/)
+<br>
+Here's the [demo](https://www.youtube.com/watch?v=2GaBBdnadeU&t=238s) on how to run the program and verify the smart contract on the 4 platforms mentioned.
