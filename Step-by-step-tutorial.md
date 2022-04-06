@@ -53,7 +53,7 @@ https://etherscan.io/myapikey
 <br><img src="https://user-images.githubusercontent.com/61367983/161030292-6a58ffe2-b687-47f9-9a7f-bf184e9401f2.png" width="65%" height="65%"> 
 
 ### 5. Create account for NFT platforms
-Create account for [Rarible](https://rinkeby.rarible.com/), [NFTrade](https://testnets.nftrade.com/), [Opensea](https://testnets.opensea.io/), and [Looksrare](https://rinkeby.looksrare.org/) with your Metamask.
+Create account for [Rarible](https://rinkeby.rarible.com/), [NFTrade](https://testnets.nftrade.com/), [Opensea](https://testnets.opensea.io/), and [LooksRare](https://rinkeby.looksrare.org/) with your Metamask.
 
 ### 6. Pinata account
 Browse to [Pinata](https://app.pinata.cloud/) and create an account for it.
@@ -101,6 +101,6 @@ Examples of OpenSea testnet NFT collection to test with:
 <br> [Opensea](https://testnets.opensea.io/)
 <br> [Rarible](https://rinkeby.rarible.com/)
 <br> [NFTrade](https://testnets.nftrade.com/) 
-<br> [Looksrare](https://rinkeby.looksrare.org/)
+<br> [LooksRare](https://rinkeby.looksrare.org/)
 
 Here's the demo on how to run the program and verify the smart contract on the 4 platforms mentioned.
